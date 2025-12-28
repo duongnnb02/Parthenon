@@ -1,0 +1,61 @@
+[
+  {
+    "line": 1,
+    "uri": "file:src/test/java/features/login.feature",
+    "id": "login",
+    "keyword": "Feature",
+    "name": "Login",
+    "description": "",
+    "elements": [
+      {
+        "start_timestamp": "2025-09-25T10:56:31.148Z",
+        "line": 2,
+        "id": "login;login-successfully",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "name": "Login successfully",
+        "description": "",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "line": 3,
+            "match": {},
+            "name": "Browser has Nightly",
+            "result": {
+              "status": "undefined"
+            }
+          },
+          {
+            "keyword": "And ",
+            "line": 4,
+            "match": {},
+            "name": "User has wallet",
+            "result": {
+              "status": "skipped"
+            }
+          },
+          {
+            "keyword": "When ",
+            "line": 5,
+            "match": {},
+            "name": "User connect Nightly wallet",
+            "result": {
+              "duration": 1000300,
+              "status": "skipped"
+            }
+          },
+          {
+            "keyword": "Then ",
+            "line": 6,
+            "match": {},
+            "name": "User logins successfully",
+            "result": {
+              "status": "skipped"
+            }
+          }
+        ]
+      }
+    ],
+    "tags": []
+  }
+]
